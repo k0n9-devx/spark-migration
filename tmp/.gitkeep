@@ -1,0 +1,11 @@
+# 临时文件目录
+
+验证结果等中间文件存放在此目录。
+
+目录结构：
+tmp/
+└── validation/
+    ├── <task_name>/
+    │   ├── result.json      # 验证结果
+    │   └── diff_report.md   # 差异报告
+    └── batch_result.json    # 批量验证报告

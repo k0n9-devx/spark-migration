@@ -1,0 +1,11 @@
+# 输出目录
+
+迁移后的文件将输出到此目录。
+
+目录结构：
+output/
+├── <task_name>/
+│   ├── migrated.py      # 迁移后的 Python 文件
+│   ├── migrated.sql     # 迁移后的 SQL 文件
+│   └── migration_log.json  # 迁移日志
+└── batch_summary.json   # 批量迁移报告（批量模式）

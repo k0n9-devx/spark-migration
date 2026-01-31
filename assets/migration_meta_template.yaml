@@ -1,0 +1,34 @@
+# Spark Migration 配置文件
+# 将此文件放在你的项目根目录，命名为 migration_meta.yaml
+
+# 迁移配置
+migration:
+  # 是否原地修改文件（会自动备份）
+  in_place: true
+  
+  # 输出目录（in_place: false 时使用）
+  # output_dir: ./migrated
+
+# 待迁移的任务列表
+tasks:
+  # 方式 1: 指定 py 和 sql 文件路径
+  - name: dm_risk_dependent
+    py_file: ./scripts/dm_risk_dependent.py
+    sql_file: ./scripts/dm_risk_dependent.sql
+  
+  - name: dm_user_profile
+    py_file: ./scripts/dm_user_profile.py
+    sql_file: ./scripts/dm_user_profile.sql
+
+  # 方式 2: 指定目录，自动匹配同名的 .py 和 .sql 文件
+  # - name: dm_order_summary
+  #   dir: ./scripts/order/
+  
+  # 方式 3: 使用通配符批量指定
+  # - pattern: ./scripts/dm_*.py
+  #   # 会自动查找同名的 .sql 文件
+
+# 跳过的任务（已迁移或不需要迁移）
+skip:
+  - dm_already_migrated
+  - dm_no_need_migrate

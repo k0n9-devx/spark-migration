@@ -1,0 +1,11 @@
+# 输入目录
+
+将待迁移的 Python 和 SQL 文件放在此目录下。
+
+文件命名规则：
+- Python 文件: <task_name>.py
+- SQL 文件: <task_name>.sql
+
+示例：
+- dm_risk_dependent.py
+- dm_risk_dependent.sql

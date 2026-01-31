@@ -1,0 +1,9 @@
+{
+  "task": "test_task",
+  "status": "success",
+  "rules_applied": [
+    "日期参数迁移"
+  ],
+  "manual_review_items": [],
+  "warnings": []
+}

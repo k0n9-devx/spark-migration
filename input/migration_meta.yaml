@@ -1,0 +1,11 @@
+# Spark Migration 配置文件
+
+migration:
+  in_place: true
+
+tasks:
+  - name: test_task
+    py_file: ./test_task.py
+    sql_file: ./test_task.sql
+
+skip:
